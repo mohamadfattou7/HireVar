@@ -187,7 +187,7 @@ export function ContactSection() {
           <motion.div {...fadeInUp} transition={{ delay: 0.4 }} className="mt-12 text-center">
             <div className="text-center">
               <div className="text-gray-400 text-sm uppercase tracking-wide mb-2">Email</div>
-              <div className="text-white">contact@hirevar.com</div>
+              <div className="text-white">info@hirevar.com</div>
             </div>
           </motion.div>
         </motion.div>

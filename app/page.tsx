@@ -346,20 +346,9 @@ function LandingPageContent() {
                 <span className="text-xs text-gray-500">Powered by PortalVar</span>
               </div>
             </div>
-            <div className="flex space-x-6 text-gray-400">
-              <a href="#" className="hover:text-white transition-colors">
-                Privacy
-              </a>
-              <a href="#" className="hover:text-white transition-colors">
-                Terms
-              </a>
-              <a href="#" className="hover:text-white transition-colors">
-                Support
-              </a>
-            </div>
           </div>
           <div className="mt-8 pt-8 border-t border-gray-800 text-center text-gray-400">
-            <p>&copy; 2024 HireVar. All rights reserved.</p>
+            <p>&copy; 2025 HireVar. All rights reserved.</p>
           </div>
         </div>
       </footer>
